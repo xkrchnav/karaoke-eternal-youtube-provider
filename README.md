@@ -2,6 +2,11 @@
 
 [![CI](https://github.com/xkrchnav/karaoke-eternal-youtube-provider/actions/workflows/ci.yml/badge.svg)](https://github.com/xkrchnav/karaoke-eternal-youtube-provider/actions/workflows/ci.yml)
 
+> **Moved:** this provider now lives in the
+> [karaoke-eternal-providers monorepo](https://github.com/xkrchnav/karaoke-eternal-providers/tree/main/providers/youtube).
+> New development, CI and releases happen there, together with the archive.org provider and the
+> ready-to-run Docker stack. This repository is kept for history.
+
 A self-hosted [Karaoke Eternal](https://www.karaoke-eternal.com/) **song provider** that searches
 YouTube with [yt-dlp](https://github.com/yt-dlp/yt-dlp) and downloads the matching video into your
 karaoke library as an MP4.
@@ -98,8 +103,8 @@ ffmpeg -version
 ## 3. Local development
 
 ```bash
-git clone <your-fork-url> karaoke-eternal-youtube-provider
-cd karaoke-eternal-youtube-provider
+git clone https://github.com/xkrchnav/karaoke-eternal-providers.git
+cd karaoke-eternal-providers/providers/youtube
 npm install
 ```
 
